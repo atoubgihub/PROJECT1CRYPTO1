@@ -1,6 +1,7 @@
 import { Metadata } from 'next';
 import { notFound } from 'next/navigation';
 import Link from 'next/link';
+import Image from 'next/image';
 import { posts } from '@/data/posts';
 import AdPlacement from '@/components/AdPlacement';
 
@@ -33,6 +34,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       publishedTime: post.date,
       authors: [post.author],
       tags: post.tags,
+      images: post.image ? [{ url: post.image, width: 800, height: 500, alt: post.title }] : undefined,
     },
     twitter: {
       card: 'summary_large_image',
@@ -105,6 +107,7 @@ export default async function ArticlePage({ params }: Props) {
     '@type': 'Article',
     headline: post.title,
     description: post.metaDescription,
+    image: post.image || undefined,
     datePublished: isoPublishedDate,
     dateModified: isoPublishedDate,
     author: {
@@ -115,6 +118,10 @@ export default async function ArticlePage({ params }: Props) {
       '@type': 'Organization',
       name: 'ChainPulse',
       url: 'https://chainpulse.io',
+      logo: {
+        '@type': 'ImageObject',
+        url: 'https://chainpulse.io/icon-512x512.png',
+      },
     },
     articleSection: post.category,
     keywords: [...post.tags, ...post.keywordCluster].join(', '),
@@ -135,9 +142,9 @@ export default async function ArticlePage({ params }: Props) {
 
   return (
     <article className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema).replace(/</g, '\\u003c') }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema).replace(/</g, '\\u003c') }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema).replace(/</g, '\\u003c') }} />
       <div className="flex flex-col lg:flex-row gap-12">
         <div className="flex-1 max-w-3xl">
           <nav className="flex items-center gap-2 text-sm text-dark-400 mb-6">
@@ -174,7 +181,20 @@ export default async function ArticlePage({ params }: Props) {
             <span className="hidden sm:block text-xs text-dark-400 rounded-lg border border-white/10 px-3 py-1">SEO optimized article</span>
           </div>
 
-          <div className={`w-full h-64 sm:h-80 rounded-2xl mb-8 border border-white/10 ${post.thumbnail}`} />
+          {post.image ? (
+            <div className="relative w-full h-64 sm:h-80 rounded-2xl mb-8 border border-white/10 overflow-hidden">
+              <Image
+                src={post.image}
+                alt={post.title}
+                fill
+                sizes="(max-width: 768px) 100vw, 800px"
+                className="object-cover"
+                priority
+              />
+            </div>
+          ) : (
+            <div className={`w-full h-64 sm:h-80 rounded-2xl mb-8 border border-white/10 ${post.thumbnail}`} />
+          )}
 
           <AdPlacement slot="in-article" className="mb-8" />
 
@@ -240,7 +260,19 @@ export default async function ArticlePage({ params }: Props) {
               <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
                 {relatedPosts.map(rp => (
                   <Link key={rp.slug} href={`/blog/${rp.slug}`} className="group block p-4 rounded-xl border border-white/10 bg-white/[0.03] hover:border-primary-400/30 transition-all">
-                    <div className={`w-full h-32 rounded-lg mb-3 border border-white/10 ${rp.thumbnail}`} />
+                    <div className="relative w-full h-32 rounded-lg mb-3 border border-white/10 overflow-hidden">
+                      {rp.image ? (
+                        <Image
+                          src={rp.image}
+                          alt={rp.title}
+                          fill
+                          sizes="(max-width: 768px) 100vw, 33vw"
+                          className="object-cover"
+                        />
+                      ) : (
+                        <div className={`absolute inset-0 ${rp.thumbnail}`} />
+                      )}
+                    </div>
                     <h3 className="text-white text-sm font-medium group-hover:text-primary-300 transition-colors line-clamp-2">{rp.title}</h3>
                     <p className="text-dark-400 text-xs mt-1">{rp.readTime}</p>
                   </Link>

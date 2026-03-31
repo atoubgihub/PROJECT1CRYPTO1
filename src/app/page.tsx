@@ -1,10 +1,16 @@
-'use client';
-
-import { motion } from 'framer-motion';
+import { Metadata } from 'next';
 import Link from 'next/link';
 import BlogCard from '@/components/BlogCard';
+import MotionDiv from '@/components/MotionDiv';
 import AdPlacement from '@/components/AdPlacement';
 import { posts } from '@/data/posts';
+
+export const metadata: Metadata = {
+  title: 'ChainPulse - Crypto News, Trading Strategies & Blockchain Education',
+  description:
+    'Discover high-quality crypto analysis, practical trading guides, and blockchain education. Expert insights on Bitcoin, Ethereum, DeFi, NFTs, and Web3 updated daily.',
+  alternates: { canonical: '/' },
+};
 
 const categories = [
   { name: 'Crypto News', slug: 'crypto-news', icon: '📰', description: 'Latest developments in the crypto world', count: 0 },
@@ -29,7 +35,7 @@ export default function Home() {
       <section className="relative overflow-hidden border-b border-white/10">
         <div className="absolute inset-0 bg-[radial-gradient(circle_at_top,_rgba(59,130,246,0.2),_transparent_45%),radial-gradient(circle_at_80%_20%,_rgba(245,158,11,0.15),_transparent_35%)]" />
         <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-24 pb-20">
-          <motion.div
+          <MotionDiv
             initial={{ opacity: 0, y: 30 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6 }}
@@ -65,7 +71,7 @@ export default function Home() {
                 About Us
               </Link>
             </div>
-          </motion.div>
+          </MotionDiv>
 
           <div className="mt-14 grid grid-cols-2 md:grid-cols-4 gap-4">
             {[
@@ -88,12 +94,7 @@ export default function Home() {
       </div>
 
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
-        <motion.div
-          initial={{ opacity: 0, y: 20 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true }}
-          className="flex items-center justify-between mb-8"
-        >
+        <div className="flex items-center justify-between mb-8">
           <div>
             <h2 className="text-2xl sm:text-3xl font-bold text-white">Featured Picks</h2>
             <p className="text-dark-400 mt-2">High-engagement articles selected for quality and relevance</p>
@@ -101,7 +102,7 @@ export default function Home() {
           <Link href="/blog" className="text-primary-300 hover:text-primary-200 text-sm font-semibold transition-colors">
             View All →
           </Link>
-        </motion.div>
+        </div>
         <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-4 gap-6">
           {featuredPosts.map((post, index) => (
             <BlogCard key={post.slug} {...post} index={index} />
@@ -110,45 +111,28 @@ export default function Home() {
       </section>
 
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
-        <motion.div
-          initial={{ opacity: 0, y: 20 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true }}
-          className="text-center mb-12"
-        >
+        <div className="text-center mb-12">
           <h2 className="text-2xl sm:text-3xl font-bold text-white mb-4">Explore by Topic</h2>
           <p className="text-dark-400">Structured content hubs that improve discoverability</p>
-        </motion.div>
+        </div>
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
-          {categoriesWithCount.map((cat, index) => (
-            <motion.div
+          {categoriesWithCount.map((cat) => (
+            <Link
               key={cat.slug}
-              initial={{ opacity: 0, y: 20 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true }}
-              transition={{ delay: index * 0.1 }}
+              href={`/blog?category=${cat.slug}`}
+              className="block p-6 rounded-2xl border border-white/10 bg-white/[0.03] hover:border-primary-400/40 hover:bg-white/[0.06] transition-all group"
             >
-              <Link
-                href={`/blog?category=${cat.slug}`}
-                className="block p-6 rounded-2xl border border-white/10 bg-white/[0.03] hover:border-primary-400/40 hover:bg-white/[0.06] transition-all group"
-              >
-                <div className="text-3xl mb-3">{cat.icon}</div>
-                <h3 className="text-white font-semibold mb-1 group-hover:text-primary-300 transition-colors">{cat.name}</h3>
-                <p className="text-dark-400 text-sm mb-2">{cat.description}</p>
-                <span className="text-primary-300 text-xs font-semibold">{cat.count} articles</span>
-              </Link>
-            </motion.div>
+              <div className="text-3xl mb-3">{cat.icon}</div>
+              <h3 className="text-white font-semibold mb-1 group-hover:text-primary-300 transition-colors">{cat.name}</h3>
+              <p className="text-dark-400 text-sm mb-2">{cat.description}</p>
+              <span className="text-primary-300 text-xs font-semibold">{cat.count} articles</span>
+            </Link>
           ))}
         </div>
       </section>
 
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
-        <motion.div
-          initial={{ opacity: 0, y: 20 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true }}
-          className="flex items-center justify-between mb-8"
-        >
+        <div className="flex items-center justify-between mb-8">
           <div>
             <h2 className="text-2xl sm:text-3xl font-bold text-white">Latest Articles</h2>
             <p className="text-dark-400 mt-2">Fresh publishing stream optimized for returning users</p>
@@ -156,7 +140,7 @@ export default function Home() {
           <Link href="/blog" className="text-primary-300 hover:text-primary-200 text-sm font-semibold transition-colors">
             View All →
           </Link>
-        </motion.div>
+        </div>
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
           {latestPosts.map((post, index) => (
             <BlogCard key={post.slug} {...post} index={index} />

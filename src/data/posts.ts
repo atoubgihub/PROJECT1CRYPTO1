@@ -10,6 +10,7 @@ interface PostSeed {
   date: string;
   readTime: string;
   focus: string;
+  image: string;
 }
 
 export interface BlogPost {
@@ -24,6 +25,7 @@ export interface BlogPost {
   date: string;
   readTime: string;
   thumbnail: string;
+  image: string;
   metaTitle: string;
   metaDescription: string;
   keywordCluster: string[];
@@ -80,6 +82,7 @@ const postSeeds: PostSeed[] = [
     date: 'March 31, 2026',
     readTime: '8 min read',
     focus: 'interpreting daily ETF data with a long-term mindset',
+    image: 'https://images.unsplash.com/photo-1518546305927-5a555bb7020d?w=800&h=500&q=80&auto=format&fit=crop',
   },
   {
     title: 'Ethereum Pectra Upgrade: Key Changes and Timeline',
@@ -89,6 +92,7 @@ const postSeeds: PostSeed[] = [
     date: 'March 30, 2026',
     readTime: '9 min read',
     focus: 'separating confirmed upgrades from speculation',
+    image: 'https://images.unsplash.com/photo-1639762681485-074b7f938ba0?w=800&h=500&q=80&auto=format&fit=crop',
   },
   {
     title: 'Solana Fee Trends in 2026: Is Activity Sustainable?',
@@ -98,6 +102,7 @@ const postSeeds: PostSeed[] = [
     date: 'March 29, 2026',
     readTime: '7 min read',
     focus: 'comparing growth metrics with network health',
+    image: 'https://images.unsplash.com/photo-1622630998477-20aa696ecb05?w=800&h=500&q=80&auto=format&fit=crop',
   },
   {
     title: 'How to Build a Risk-First Crypto Trading Plan',
@@ -107,6 +112,7 @@ const postSeeds: PostSeed[] = [
     date: 'March 28, 2026',
     readTime: '10 min read',
     focus: 'setting hard limits before profits are on the table',
+    image: 'https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?w=800&h=500&q=80&auto=format&fit=crop',
   },
   {
     title: 'Dollar-Cost Averaging vs Swing Entries: Which Fits Your Personality?',
@@ -116,6 +122,7 @@ const postSeeds: PostSeed[] = [
     date: 'March 27, 2026',
     readTime: '8 min read',
     focus: 'matching strategy to consistency and temperament',
+    image: 'https://images.unsplash.com/photo-1535320903710-d993d3d77d29?w=800&h=500&q=80&auto=format&fit=crop',
   },
   {
     title: 'Spot vs Futures in Crypto: Hidden Costs Traders Ignore',
@@ -125,6 +132,7 @@ const postSeeds: PostSeed[] = [
     date: 'March 26, 2026',
     readTime: '8 min read',
     focus: 'understanding full trade cost beyond entry and exit',
+    image: 'https://images.unsplash.com/photo-1642790106117-e829e14a795f?w=800&h=500&q=80&auto=format&fit=crop',
   },
   {
     title: 'Crypto Wallet Security Checklist for 2026',
@@ -134,6 +142,7 @@ const postSeeds: PostSeed[] = [
     date: 'March 25, 2026',
     readTime: '9 min read',
     focus: 'turning security habits into a repeatable routine',
+    image: 'https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=800&h=500&q=80&auto=format&fit=crop',
   },
   {
     title: 'How to Avoid Rug Pulls: Red Flags in Token Launches',
@@ -143,6 +152,7 @@ const postSeeds: PostSeed[] = [
     date: 'March 24, 2026',
     readTime: '8 min read',
     focus: 'spotting avoidable risks before capital is exposed',
+    image: 'https://images.unsplash.com/photo-1563986768609-322da13575f2?w=800&h=500&q=80&auto=format&fit=crop',
   },
   {
     title: 'Best Hardware Wallet Setup: Beginner to Pro',
@@ -152,6 +162,7 @@ const postSeeds: PostSeed[] = [
     date: 'March 23, 2026',
     readTime: '11 min read',
     focus: 'creating layered security without unnecessary complexity',
+    image: 'https://images.unsplash.com/photo-1551808525-51a94da548ce?w=800&h=500&q=80&auto=format&fit=crop',
   },
   {
     title: 'DeFi Yield Farming in 2026: Reward vs Smart Contract Risk',
@@ -161,6 +172,7 @@ const postSeeds: PostSeed[] = [
     date: 'March 22, 2026',
     readTime: '9 min read',
     focus: 'evaluating yield opportunities with downside awareness',
+    image: 'https://images.unsplash.com/photo-1620321023374-d1a68fbc720d?w=800&h=500&q=80&auto=format&fit=crop',
   },
   {
     title: 'NFT Royalties Today: What Creators and Collectors Should Expect',
@@ -170,6 +182,7 @@ const postSeeds: PostSeed[] = [
     date: 'March 21, 2026',
     readTime: '7 min read',
     focus: 'adapting to platform-level policy shifts',
+    image: 'https://images.unsplash.com/photo-1646463535346-c2d18f31e8be?w=800&h=500&q=80&auto=format&fit=crop',
   },
   {
     title: 'What Is Account Abstraction and Why It Matters for UX',
@@ -179,6 +192,7 @@ const postSeeds: PostSeed[] = [
     date: 'March 20, 2026',
     readTime: '8 min read',
     focus: 'bridging technical innovation and daily user experience',
+    image: 'https://images.unsplash.com/photo-1639322537228-f710d846310a?w=800&h=500&q=80&auto=format&fit=crop',
   },
   {
     title: 'Top Staking Strategies for Long-Term Holders',
@@ -188,6 +202,7 @@ const postSeeds: PostSeed[] = [
     date: 'March 19, 2026',
     readTime: '8 min read',
     focus: 'optimizing yield while protecting principal',
+    image: 'https://images.unsplash.com/photo-1621761191319-c6fb62004040?w=800&h=500&q=80&auto=format&fit=crop',
   },
   {
     title: 'How Crypto Airdrops Really Work (and Why Most Users Miss Them)',
@@ -197,6 +212,7 @@ const postSeeds: PostSeed[] = [
     date: 'March 18, 2026',
     readTime: '7 min read',
     focus: 'building sustainable habits for future eligibility',
+    image: 'https://images.unsplash.com/photo-1516245834210-c4c142787335?w=800&h=500&q=80&auto=format&fit=crop',
   },
   {
     title: 'Passive Income with Stablecoins: 5 Safer Approaches',
@@ -206,6 +222,7 @@ const postSeeds: PostSeed[] = [
     date: 'March 17, 2026',
     readTime: '9 min read',
     focus: 'prioritizing reliability over maximum APY',
+    image: 'https://images.unsplash.com/photo-1580519542036-c47de6196ba5?w=800&h=500&q=80&auto=format&fit=crop',
   },
   {
     title: 'Stablecoin Regulation Watch: What Could Change Next',
@@ -215,6 +232,7 @@ const postSeeds: PostSeed[] = [
     date: 'March 16, 2026',
     readTime: '8 min read',
     focus: 'tracking policy impact before it reaches retail interfaces',
+    image: 'https://images.unsplash.com/photo-1607863680198-23d4b2565df0?w=800&h=500&q=80&auto=format&fit=crop',
   },
   {
     title: 'Layer 2 Adoption Report: Winners, Risks, and User Tradeoffs',
@@ -224,6 +242,7 @@ const postSeeds: PostSeed[] = [
     date: 'March 15, 2026',
     readTime: '9 min read',
     focus: 'choosing networks based on real usage needs',
+    image: 'https://images.unsplash.com/photo-1544377193-33dcf4d68fb5?w=800&h=500&q=80&auto=format&fit=crop',
   },
   {
     title: 'Token Unlock Calendars: How to Price Dilution Risk',
@@ -233,6 +252,7 @@ const postSeeds: PostSeed[] = [
     date: 'March 14, 2026',
     readTime: '7 min read',
     focus: 'integrating dilution into valuation decisions',
+    image: 'https://images.unsplash.com/photo-1642790595397-7b87fcef0c3a?w=800&h=500&q=80&auto=format&fit=crop',
   },
   {
     title: 'Reading Candlestick Structure Without Overfitting',
@@ -242,6 +262,7 @@ const postSeeds: PostSeed[] = [
     date: 'March 13, 2026',
     readTime: '8 min read',
     focus: 'improving signal quality with multi-factor confirmation',
+    image: 'https://images.unsplash.com/photo-1642104704074-907c0698cbd9?w=800&h=500&q=80&auto=format&fit=crop',
   },
   {
     title: 'Support and Resistance Zones: Practical Chart Workflow',
@@ -251,6 +272,7 @@ const postSeeds: PostSeed[] = [
     date: 'March 12, 2026',
     readTime: '8 min read',
     focus: 'converting chart theory into actionable routines',
+    image: 'https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=800&h=500&q=80&auto=format&fit=crop',
   },
   {
     title: 'How to Create Your First Crypto Portfolio Policy',
@@ -260,6 +282,7 @@ const postSeeds: PostSeed[] = [
     date: 'March 11, 2026',
     readTime: '9 min read',
     focus: 'building discipline through predefined rules',
+    image: 'https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=800&h=500&q=80&auto=format&fit=crop',
   },
   {
     title: 'Understand Gas Fees Before You Bridge or Swap',
@@ -269,6 +292,7 @@ const postSeeds: PostSeed[] = [
     date: 'March 10, 2026',
     readTime: '7 min read',
     focus: 'planning transactions to minimize avoidable friction',
+    image: 'https://images.unsplash.com/photo-1526304640581-d334cdbbf45e?w=800&h=500&q=80&auto=format&fit=crop',
   },
   {
     title: 'What Is Proof of Reserves? A User-Friendly Breakdown',
@@ -278,6 +302,7 @@ const postSeeds: PostSeed[] = [
     date: 'March 9, 2026',
     readTime: '8 min read',
     focus: 'understanding what reserve reports can and cannot prove',
+    image: 'https://images.unsplash.com/photo-1559526324-593bc073d938?w=800&h=500&q=80&auto=format&fit=crop',
   },
   {
     title: 'Common Phishing Scams Targeting Crypto Users',
@@ -287,6 +312,7 @@ const postSeeds: PostSeed[] = [
     date: 'March 8, 2026',
     readTime: '8 min read',
     focus: 'recognizing social engineering before it escalates',
+    image: 'https://images.unsplash.com/photo-1563013544-824ae1b704d3?w=800&h=500&q=80&auto=format&fit=crop',
   },
   {
     title: '2FA vs Passkeys for Exchanges: Which Is Safer?',
@@ -296,6 +322,7 @@ const postSeeds: PostSeed[] = [
     date: 'March 7, 2026',
     readTime: '7 min read',
     focus: 'choosing practical authentication layers for daily use',
+    image: 'https://images.unsplash.com/photo-1614064641938-3bbee52942c7?w=800&h=500&q=80&auto=format&fit=crop',
   },
   {
     title: 'How to Secure Seed Phrase Backups Across Locations',
@@ -305,6 +332,7 @@ const postSeeds: PostSeed[] = [
     date: 'March 6, 2026',
     readTime: '9 min read',
     focus: 'balancing resilience and privacy in backup planning',
+    image: 'https://images.unsplash.com/photo-1550751827-4bd374c3f58b?w=800&h=500&q=80&auto=format&fit=crop',
   },
   {
     title: 'Real Utility NFTs: Beyond Profile Pictures',
@@ -314,6 +342,7 @@ const postSeeds: PostSeed[] = [
     date: 'March 5, 2026',
     readTime: '7 min read',
     focus: 'separating speculative hype from durable utility',
+    image: 'https://images.unsplash.com/photo-1637611331620-51149c7ceb94?w=800&h=500&q=80&auto=format&fit=crop',
   },
   {
     title: 'DeFi Lending 101: Collateral, Liquidation, and Rates',
@@ -323,6 +352,7 @@ const postSeeds: PostSeed[] = [
     date: 'March 4, 2026',
     readTime: '9 min read',
     focus: 'understanding liquidation math before borrowing',
+    image: 'https://images.unsplash.com/photo-1633158829585-23ba8f7c8caf?w=800&h=500&q=80&auto=format&fit=crop',
   },
   {
     title: 'DAO Governance Basics for New Community Members',
@@ -332,6 +362,7 @@ const postSeeds: PostSeed[] = [
     date: 'March 3, 2026',
     readTime: '8 min read',
     focus: 'participating effectively in decentralized decision-making',
+    image: 'https://images.unsplash.com/photo-1529107386315-e1a2ed48a620?w=800&h=500&q=80&auto=format&fit=crop',
   },
   {
     title: 'How to Earn with Liquidity Provision Without Chasing Hype',
@@ -341,6 +372,7 @@ const postSeeds: PostSeed[] = [
     date: 'March 2, 2026',
     readTime: '9 min read',
     focus: 'assessing pool quality before allocating capital',
+    image: 'https://images.unsplash.com/photo-1605792657660-596af9009e82?w=800&h=500&q=80&auto=format&fit=crop',
   },
   {
     title: 'Running a Validator Node: Costs, Rewards, and Reality',
@@ -350,6 +382,7 @@ const postSeeds: PostSeed[] = [
     date: 'March 1, 2026',
     readTime: '10 min read',
     focus: 'evaluating validator operations as a business decision',
+    image: 'https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=800&h=500&q=80&auto=format&fit=crop',
   },
   {
     title: 'Liquidity Mining Strategies in Sideways Markets',
@@ -359,6 +392,7 @@ const postSeeds: PostSeed[] = [
     date: 'February 28, 2026',
     readTime: '8 min read',
     focus: 'adapting incentive strategies to different market regimes',
+    image: 'https://images.unsplash.com/photo-1642543492481-44e81e3914a7?w=800&h=500&q=80&auto=format&fit=crop',
   },
   {
     title: 'Macroeconomic Signals Crypto Investors Should Track Weekly',
@@ -368,6 +402,7 @@ const postSeeds: PostSeed[] = [
     date: 'February 27, 2026',
     readTime: '8 min read',
     focus: 'connecting traditional macro data with crypto behavior',
+    image: 'https://images.unsplash.com/photo-1611324252875-7cb58a220e28?w=800&h=500&q=80&auto=format&fit=crop',
   },
   {
     title: 'On-Chain Metrics That Actually Help Decision-Making',
@@ -377,6 +412,7 @@ const postSeeds: PostSeed[] = [
     date: 'February 26, 2026',
     readTime: '8 min read',
     focus: 'prioritizing metrics that improve conviction and timing',
+    image: 'https://images.unsplash.com/photo-1504868584819-f8e8b4b6d7e3?w=800&h=500&q=80&auto=format&fit=crop',
   },
   {
     title: 'Institutional Custody Trends and What Retail Can Learn',
@@ -386,6 +422,7 @@ const postSeeds: PostSeed[] = [
     date: 'February 25, 2026',
     readTime: '7 min read',
     focus: 'translating enterprise-grade habits into personal custody',
+    image: 'https://images.unsplash.com/photo-1556761175-4b46a572b786?w=800&h=500&q=80&auto=format&fit=crop',
   },
   {
     title: 'Swing Trading Crypto in Volatile Conditions',
@@ -395,6 +432,7 @@ const postSeeds: PostSeed[] = [
     date: 'February 24, 2026',
     readTime: '9 min read',
     focus: 'staying systematic when markets move fast',
+    image: 'https://images.unsplash.com/photo-1590283603385-17ffb3a7f29f?w=800&h=500&q=80&auto=format&fit=crop',
   },
   {
     title: 'Stop-Loss Placement Mistakes That Hurt Performance',
@@ -404,6 +442,7 @@ const postSeeds: PostSeed[] = [
     date: 'February 23, 2026',
     readTime: '7 min read',
     focus: 'using invalidation logic instead of arbitrary distances',
+    image: 'https://images.unsplash.com/photo-1634542984003-e0fb8e200e91?w=800&h=500&q=80&auto=format&fit=crop',
   },
   {
     title: 'How to Backtest a Crypto Strategy with Simple Rules',
@@ -413,6 +452,7 @@ const postSeeds: PostSeed[] = [
     date: 'February 22, 2026',
     readTime: '10 min read',
     focus: 'building evidence before risking live capital',
+    image: 'https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=800&h=500&q=80&auto=format&fit=crop',
   },
   {
     title: 'Crypto Tax Basics: Records Every Investor Should Keep',
@@ -422,6 +462,7 @@ const postSeeds: PostSeed[] = [
     date: 'February 21, 2026',
     readTime: '8 min read',
     focus: 'organizing transaction history for clean reporting',
+    image: 'https://images.unsplash.com/photo-1554224155-6726b3ff858f?w=800&h=500&q=80&auto=format&fit=crop',
   },
   {
     title: 'How to Read a Token Whitepaper Like an Analyst',
@@ -431,6 +472,7 @@ const postSeeds: PostSeed[] = [
     date: 'February 20, 2026',
     readTime: '9 min read',
     focus: 'stress-testing project claims with structured questions',
+    image: 'https://images.unsplash.com/photo-1456324504439-367cee3b3c32?w=800&h=500&q=80&auto=format&fit=crop',
   },
   {
     title: 'Beginner Guide to Crypto Bridges and Cross-Chain Transfers',
@@ -440,6 +482,7 @@ const postSeeds: PostSeed[] = [
     date: 'February 19, 2026',
     readTime: '8 min read',
     focus: 'moving assets safely across ecosystems',
+    image: 'https://images.unsplash.com/photo-1639322537504-6427a16b0a28?w=800&h=500&q=80&auto=format&fit=crop',
   },
   {
     title: 'Smart Contract Audits: What a Passed Report Does Not Guarantee',
@@ -449,6 +492,7 @@ const postSeeds: PostSeed[] = [
     date: 'February 18, 2026',
     readTime: '8 min read',
     focus: 'interpreting audit findings with realistic expectations',
+    image: 'https://images.unsplash.com/photo-1555949963-ff9fe0c870eb?w=800&h=500&q=80&auto=format&fit=crop',
   },
   {
     title: 'How to Use Multisig Wallets for Team Treasury Security',
@@ -458,6 +502,7 @@ const postSeeds: PostSeed[] = [
     date: 'February 17, 2026',
     readTime: '9 min read',
     focus: 'hardening organizational custody with approval workflows',
+    image: 'https://images.unsplash.com/photo-1639762681057-408e52446a7e?w=800&h=500&q=80&auto=format&fit=crop',
   },
   {
     title: 'Detecting Fake Giveaways and Social Media Impersonators',
@@ -467,6 +512,7 @@ const postSeeds: PostSeed[] = [
     date: 'February 16, 2026',
     readTime: '7 min read',
     focus: 'using verification steps to block common scam paths',
+    image: 'https://images.unsplash.com/photo-1432888498266-38ffec3eaf0a?w=800&h=500&q=80&auto=format&fit=crop',
   },
   {
     title: 'Web3 Identity: Wallet Reputation, Privacy, and Tradeoffs',
@@ -476,6 +522,7 @@ const postSeeds: PostSeed[] = [
     date: 'February 15, 2026',
     readTime: '8 min read',
     focus: 'balancing personalization and on-chain privacy',
+    image: 'https://images.unsplash.com/photo-1639322537228-f710d846310a?w=800&h=500&q=80&auto=format&fit=crop',
   },
   {
     title: 'Metaverse Economy Trends: Hype, Utility, and Revenue Models',
@@ -485,6 +532,7 @@ const postSeeds: PostSeed[] = [
     date: 'February 14, 2026',
     readTime: '8 min read',
     focus: 'evaluating virtual economy durability beyond narratives',
+    image: 'https://images.unsplash.com/photo-1614850523459-c2f4c699c52e?w=800&h=500&q=80&auto=format&fit=crop',
   },
   {
     title: 'Restaking Explained: New Yield Layer or New Risk Layer?',
@@ -494,6 +542,7 @@ const postSeeds: PostSeed[] = [
     date: 'February 13, 2026',
     readTime: '9 min read',
     focus: 'assessing stacked risk in multi-layer staking systems',
+    image: 'https://images.unsplash.com/photo-1621504450181-5d356f61d307?w=800&h=500&q=80&auto=format&fit=crop',
   },
   {
     title: 'Earning from Play-to-Earn Games Without Burnout',
@@ -503,6 +552,7 @@ const postSeeds: PostSeed[] = [
     date: 'February 12, 2026',
     readTime: '7 min read',
     focus: 'measuring real returns after effort and fees',
+    image: 'https://images.unsplash.com/photo-1511512578047-dfb367046420?w=800&h=500&q=80&auto=format&fit=crop',
   },
   {
     title: 'Choosing a Crypto Cashback Card: Features That Matter',
@@ -512,6 +562,7 @@ const postSeeds: PostSeed[] = [
     date: 'February 11, 2026',
     readTime: '7 min read',
     focus: 'comparing card offers with realistic spending behavior',
+    image: 'https://images.unsplash.com/photo-1556742502-ec7c0e9f34b1?w=800&h=500&q=80&auto=format&fit=crop',
   },
   {
     title: 'Building a Monthly Crypto Income Plan You Can Sustain',
@@ -521,6 +572,7 @@ const postSeeds: PostSeed[] = [
     date: 'February 10, 2026',
     readTime: '9 min read',
     focus: 'creating a durable framework instead of chasing short-term spikes',
+    image: 'https://images.unsplash.com/photo-1579621970563-ebec7560ff3e?w=800&h=500&q=80&auto=format&fit=crop',
   },
 ];
 
@@ -589,6 +641,7 @@ export const posts: BlogPost[] = postSeeds.map((seed) => {
     date: seed.date,
     readTime: seed.readTime,
     thumbnail: category.thumbnail,
+    image: seed.image,
     metaTitle: `${seed.title} | ChainPulse`,
     metaDescription: createMetaDescription(seed.excerpt),
     keywordCluster: buildKeywordCluster(seed),

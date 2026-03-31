@@ -1,7 +1,5 @@
-'use client';
-
 import Link from 'next/link';
-import { motion } from 'framer-motion';
+import Image from 'next/image';
 
 interface BlogCardProps {
   slug: string;
@@ -11,6 +9,7 @@ interface BlogCardProps {
   date: string;
   readTime: string;
   thumbnail: string;
+  image: string;
   index?: number;
 }
 
@@ -23,18 +22,26 @@ const categoryColors: Record<string, string> = {
   'Earning': 'bg-emerald-500/20 text-emerald-400',
 };
 
-export default function BlogCard({ slug, title, excerpt, category, date, readTime, thumbnail, index = 0 }: BlogCardProps) {
+export default function BlogCard({ slug, title, excerpt, category, date, readTime, thumbnail, image, index = 0 }: BlogCardProps) {
   return (
-    <motion.div
-      initial={{ opacity: 0, y: 20 }}
-      whileInView={{ opacity: 1, y: 0 }}
-      viewport={{ once: true }}
-      transition={{ duration: 0.45, delay: index * 0.06 }}
+    <div
+      className="animate-card-in opacity-0"
+      style={{ animationDelay: `${index * 60}ms` }}
     >
       <Link href={`/blog/${slug}`} className="group block">
         <article className="h-full overflow-hidden rounded-2xl border border-white/10 bg-white/[0.03] shadow-[0_10px_40px_-25px_rgba(0,0,0,0.8)] transition-all duration-300 hover:-translate-y-1 hover:border-primary-400/40 hover:shadow-[0_20px_45px_-25px_rgba(59,130,246,0.45)]">
           <div className="relative h-52 overflow-hidden">
-            <div className={`absolute inset-0 ${thumbnail}`} />
+            {image ? (
+              <Image
+                src={image}
+                alt={title}
+                fill
+                sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
+                className="object-cover transition-transform duration-500 group-hover:scale-105"
+              />
+            ) : (
+              <div className={`absolute inset-0 ${thumbnail}`} />
+            )}
             <div className="absolute inset-0 bg-gradient-to-t from-dark-950 via-dark-950/20 to-transparent" />
             <span className={`absolute top-4 left-4 px-3 py-1 rounded-full text-xs font-semibold backdrop-blur ${categoryColors[category] || 'bg-primary-500/20 text-primary-300'}`}>
               {category}
@@ -58,6 +65,6 @@ export default function BlogCard({ slug, title, excerpt, category, date, readTim
           </div>
         </article>
       </Link>
-    </motion.div>
+    </div>
   );
 }
