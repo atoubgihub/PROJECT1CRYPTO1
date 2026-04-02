@@ -152,7 +152,7 @@ const postSeeds: PostSeed[] = [
     date: 'March 24, 2026',
     readTime: '8 min read',
     focus: 'spotting avoidable risks before capital is exposed',
-    image: 'https://images.unsplash.com/photo-1563986768609-322da13575f2?w=800&h=500&q=80&auto=format&fit=crop',
+    image: 'https://images.unsplash.com/photo-1633265486064-086b219458ec?w=800&h=500&q=80&auto=format&fit=crop',
   },
   {
     title: 'Best Hardware Wallet Setup: Beginner to Pro',
@@ -182,7 +182,7 @@ const postSeeds: PostSeed[] = [
     date: 'March 21, 2026',
     readTime: '7 min read',
     focus: 'adapting to platform-level policy shifts',
-    image: 'https://images.unsplash.com/photo-1646463535346-c2d18f31e8be?w=800&h=500&q=80&auto=format&fit=crop',
+    image: 'https://images.unsplash.com/photo-1634704784915-aacf363b021f?w=800&h=500&q=80&auto=format&fit=crop',
   },
   {
     title: 'What Is Account Abstraction and Why It Matters for UX',
@@ -252,7 +252,7 @@ const postSeeds: PostSeed[] = [
     date: 'March 14, 2026',
     readTime: '7 min read',
     focus: 'integrating dilution into valuation decisions',
-    image: 'https://images.unsplash.com/photo-1642790595397-7b87fcef0c3a?w=800&h=500&q=80&auto=format&fit=crop',
+    image: 'https://images.unsplash.com/photo-1625806786037-2af608423424?w=800&h=500&q=80&auto=format&fit=crop',
   },
   {
     title: 'Reading Candlestick Structure Without Overfitting',
@@ -402,7 +402,7 @@ const postSeeds: PostSeed[] = [
     date: 'February 27, 2026',
     readTime: '8 min read',
     focus: 'connecting traditional macro data with crypto behavior',
-    image: 'https://images.unsplash.com/photo-1611324252875-7cb58a220e28?w=800&h=500&q=80&auto=format&fit=crop',
+    image: 'https://images.unsplash.com/photo-1611605698335-8b1569810432?w=800&h=500&q=80&auto=format&fit=crop',
   },
   {
     title: 'On-Chain Metrics That Actually Help Decision-Making',
@@ -502,7 +502,7 @@ const postSeeds: PostSeed[] = [
     date: 'February 17, 2026',
     readTime: '9 min read',
     focus: 'hardening organizational custody with approval workflows',
-    image: 'https://images.unsplash.com/photo-1639762681057-408e52446a7e?w=800&h=500&q=80&auto=format&fit=crop',
+    image: 'https://images.unsplash.com/photo-1639322537504-6427a16b0a28?w=800&h=500&q=80&auto=format&fit=crop',
   },
   {
     title: 'Detecting Fake Giveaways and Social Media Impersonators',
